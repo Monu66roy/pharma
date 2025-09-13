@@ -1,0 +1,891 @@
+{
+  "slides": [
+    {
+      "id": 1,
+      "title": "Your Prescription for Affordable Health Solution",
+      "desc": "Discover high-quality healthcare products at prices you can trust. Our mission is to make health accessible to everyone.",
+      "img": "src/assets/7e5b68b9-e63d-4986-abeb-c9b6a4e662a9.png",
+      "btn1": "Explore Services",
+      "btn2": "Get Started",
+      "link1": "/services",
+      "link2": "/signup"
+    },
+    {
+      "id": 2,
+      "title": "Trusted Care for a Healthier Tomorrow",
+      "desc": "We combine innovation and compassion to bring you solutions that improve your wellbeing and help you live a healthier life.",
+      "img": "src/assets/9a6c7307-8079-4175-9691-ab03280f0315-removebg-preview.png",
+      "btn1": "Learn More",
+      "btn2": "Contact Us",
+      "link1": "/about",
+      "link2": "/contact"
+    },
+    {
+      "id": 3,
+      "title": "Innovation in Healthcare at Your Fingertips",
+      "desc": "Stay ahead with our modern healthcare tools, designed to give you fast, reliable, and smart solutions anytime, anywhere.",
+      "img": "https://static.vecteezy.com/system/resources/thumbnails/011/104/438/small/3d-first-aid-kit-bag-with-laptop-computer-check-list-png.png",
+      "btn1": "Try Now",
+      "btn2": "Shop Products",
+      "link1": "/try",
+      "link2": "/shop"
+    }
+  ],
+  "floatingDecorations": [
+    {
+      "id": 1,
+      "img": "https://static.vecteezy.com/system/resources/previews/043/987/887/non_2x/medicine-3d-icon-png.png",
+      "top": "10%",
+      "left": "5%",
+      "size": 50
+    },
+    {
+      "id": 2,
+      "img": "https://static.vecteezy.com/system/resources/previews/019/465/340/non_2x/realistic-medical-stethoscope-on-transparent-background-free-png.png",
+      "top": "30%",
+      "left": "80%",
+      "size": 60
+    },
+    {
+      "id": 3,
+      "img": "https://pngimg.com/uploads/syringe/syringe_PNG12387.png",
+      "top": "70%",
+      "left": "15%",
+      "size": 40
+    },
+    {
+      "id": 4,
+      "img": "src/assets/pills.png",
+      "top": "50%",
+      "left": "60%",
+      "size": 45
+    }
+  ],
+  "features": [
+    {
+      "id": 1,
+      "icon": "ri-truck-line",
+      "title": "Free Delivery",
+      "desc": "Free delivery on orders above NPR 5000"
+    },
+    {
+      "id": 2,
+      "icon": "ri-time-line",
+      "title": "24/7 Support",
+      "desc": "We are here to help anytime"
+    },
+    {
+      "id": 3,
+      "icon": "ri-shield-check-line",
+      "title": "Safe & Secure",
+      "desc": "Trusted pharmacy with secure payments"
+    },
+    {
+      "id": 4,
+      "icon": "ri-heart-line",
+      "title": "Best Offers",
+      "desc": "Exclusive discounts and rewards"
+    }
+  ],
+  "imageCards": [
+    {
+      "id": 1,
+      "title": "Skin Care",
+      "img": "https://thekarostartup.com/wp-content/uploads/2024/02/Top-10-Skin-Care-Brands-in-India.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Health Supplements",
+      "img": "https://health.drmorepen.com/cdn/shop/articles/what-are-health-supplements-and-importance-for-human-body-980782_16300feb-8104-4cfc-85d6-e8a8780c938e.jpg?v=1745654424"
+    },
+    {
+      "id": 3,
+      "title": "Pharmacy Essentials",
+      "img": "https://www.andersoncollege.com/wp-content/uploads/2022/03/shutterstock_1060458122-e1646925352713.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Vitamins & Minerals",
+      "img": "https://svmoregroup.com/wp-content/themes/yootheme/cache/8c/The-Benefits-of-Multivitamin-and-Mineral-Supplements-8cb2dc66.jpeg"
+    },
+    {
+      "id": 5,
+      "title": "Personal Care",
+      "img": "https://cdn.shopify.com/s/files/1/0646/1551/4330/files/Importance_of_Personal_Care_Products_480x480.webp?v=1673811372"
+    }
+  ],
+    "imageCards2": [
+    {
+      "id": 1,
+      "img": "https://thekarostartup.com/wp-content/uploads/2024/02/Top-10-Skin-Care-Brands-in-India.jpg",
+      "title": "Skin Care",
+      "desc": "Premium skin care products for all types of skin"
+    },
+    {
+      "id": 2,
+      "img": "https://health.drmorepen.com/cdn/shop/articles/what-are-health-supplements-and-importance-for-human-body-980782_16300feb-8104-4cfc-85d6-e8a8780c938e.jpg?v=1745654424",
+      "title": "Pharmacy",
+      "desc": "Trusted pharmacy products with safe delivery good and quality"
+    },
+    {
+      "id": 3,
+      "img": "https://www.andersoncollege.com/wp-content/uploads/2022/03/shutterstock_1060458122-e1646925352713.jpg",
+      "title": "Vitamins",
+      "desc": "Essential vitamins and supplements for healthy life"
+    },
+    {
+      "id": 3,
+      "img": "https://www.andersoncollege.com/wp-content/uploads/2022/03/shutterstock_1060458122-e1646925352713.jpg",
+      "title": "Vitamins",
+      "desc": "Essential vitamins and supplements for healthy life"
+    }
+  ],
+  "trendingProducts": [
+    {
+      "id": 1,
+      "img": "https://images.unsplash.com/photo-1606813903701-3e4a6f7a1e1e?auto=format&fit=crop&w=400&q=80",
+      "title": "Vitamin C Serum",
+      "price": "NPR 1,200"
+    },
+    {
+      "id": 2,
+      "img": "https://images.unsplash.com/photo-1596461404969-29c151a3f9a0?auto=format&fit=crop&w=400&q=80",
+      "title": "Face Moisturizer",
+      "price": "NPR 850"
+    },
+    {
+      "id": 3,
+      "img": "https://images.unsplash.com/photo-1600185361561-7d9f7d7a87c6?auto=format&fit=crop&w=400&q=80",
+      "title": "Hand Sanitizer",
+      "price": "NPR 350"
+    },
+    {
+      "id": 4,
+      "img": "https://images.unsplash.com/photo-1588776814546-4f1f0b84f2a2?auto=format&fit=crop&w=400&q=80",
+      "title": "Herbal Shampoo",
+      "price": "NPR 1,100"
+    },
+    {
+      "id": 5,
+      "img": "https://images.unsplash.com/photo-1610878180933-11d51e4f90f3?auto=format&fit=crop&w=400&q=80",
+      "title": "Pain Relief Gel",
+      "price": "NPR 950"
+    },
+    {
+      "id": 6,
+      "img": "https://images.unsplash.com/photo-1611095564980-0cf049b3565f?auto=format&fit=crop&w=400&q=80",
+      "title": "Multivitamin Tablets",
+      "price": "NPR 1,500"
+    }
+  ],
+  "ProductData":[
+  {
+    "title": "Medicin Premium Health Supplement",
+    "image": "https://png.pngtree.com/png-clipart/20250115/original/pngtree-green-and-white-herbal-capsules-for-health-supplements-png-image_20196700.png",
+    "price": 2000,
+    "discount": "20%",
+    "rating": 4.5,
+    "description": "Supports overall health and wellness, improves immunity, and helps with recovery.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Advanced Vitamin Complex",
+    "image": "https://aor.ca/wp-content/uploads/2023/01/AOR04167-Advanced-B-Complex.png",
+    "price": 1800,
+    "discount": "18%",
+    "rating": 4.2,
+    "description": "Boosts energy levels and strengthens the immune system.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Omega 3 Fish Oil Capsules",
+    "image": "https://shop.biotechusa.com/cdn/shop/products/600x600_MegaOmega3_180caps.png?v=1623329820",
+    "price": 2200,
+    "discount": "22%",
+    "rating": 4.8,
+    "description": "Supports heart health, brain function, and joint mobility.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Herbal Digestive Aid",
+    "image": "https://www.gaiaherbs.com/cdn/shop/files/Gaia-Herbs-Gas-And-Bloating_LAC10050_104_PDP_4c8fb95d-af69-4ff5-b9ad-9f0417d0bb0e.png?v=1695396511",
+    "price": 1500,
+    "discount": "17%",
+    "rating": 3.9,
+    "description": "Promotes healthy digestion and reduces bloating.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Joint Flex Supplement",
+    "image": "https://ofoghdarou.com/wp-content/uploads/2024/12/Artboard-89-1024x1024.png",
+    "price": 2500,
+    "discount": "20%",
+    "rating": 4.7,
+    "description": "Helps maintain joint flexibility and reduce discomfort.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Immunity Booster Tablets",
+    "image": "https://m.media-amazon.com/images/I/51h12xvWj3L._UF1000,1000_QL80_.jpg",
+    "price": 2100,
+    "discount": "19%",
+    "rating": 4.4,
+    "description": "Strengthens immunity and supports overall wellness.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Daily Multivitamin Capsules",
+    "image": "https://media.amway.in/sys-master/images/h2e/hdd/9201504550942/EIA.w800.h800.313504ID_Daily-1201.png",
+    "price": 1950,
+    "discount": "18%",
+    "rating": 4.1,
+    "description": "Provides essential vitamins and minerals for daily health.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Calcium & Vitamin D3",
+    "image": "https://www.nutrifactor.com.pk/cdn/shop/files/Bonex-D-30-New.png?v=1717676296",
+    "price": 2300,
+    "discount": "18%",
+    "rating": 4.6,
+    "description": "Supports bone health and strengthens teeth.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Natural Sleep Aid",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj2sACMYCFEHBS6HmHPIh3rnMNDfFoD4C3Lw&s",
+    "price": 1700,
+    "discount": "19%",
+    "rating": 4.0,
+    "description": "Helps improve sleep quality and reduce stress.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Probiotic Digestive Formula",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTHT1gNU5CACA8uBwVX4WoqO1okY2Q1lLAuw&s",
+    "price": 2000,
+    "discount": "20%",
+    "rating": 4.3,
+    "description": "Supports gut health and maintains a healthy digestive system.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Energy & Vitality Booster",
+    "image": "https://m.media-amazon.com/images/I/61+Dkz3cgKL.jpg",
+    "price": 2250,
+    "discount": "0%",
+    "rating": 4.5,
+    "description": "Increases energy levels and reduces fatigue.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Heart Health Supplement",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBg_Mo1wc2hHxpXwcFO5MTLugUh-e7eM97Xg&s",
+    "price": 2400,
+    "discount": "20%",
+    "rating": 4.7,
+    "description": "Supports cardiovascular health and circulation.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Immunity Max Capsules",
+    "image": "https://png.pngtree.com/png-clipart/20250115/original/pngtree-green-and-white-herbal-capsules-for-health-supplements-png-image_20196700.png",
+    "price": 2100,
+    "discount": "20%",
+    "rating": 4.6,
+    "description": "Boosts immunity and overall wellness.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Energy Boost Complex",
+    "image": "https://aor.ca/wp-content/uploads/2023/01/AOR04167-Advanced-B-Complex.png",
+    "price": 1850,
+    "discount": "18%",
+    "rating": 4.3,
+    "description": "Enhances energy levels and supports metabolism.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Heart & Brain Omega 3",
+    "image": "https://shop.biotechusa.com/cdn/shop/products/600x600_MegaOmega3_180caps.png?v=1623329820",
+    "price": 2250,
+    "discount": "22%",
+    "rating": 4.7,
+    "description": "Supports cardiovascular and cognitive health.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Digestive Herbal Aid",
+    "image": "https://www.gaiaherbs.com/cdn/shop/files/Gaia-Herbs-Gas-And-Bloating_LAC10050_104_PDP_4c8fb95d-af69-4ff5-b9ad-9f0417d0bb0e.png?v=1695396511",
+    "price": 1550,
+    "discount": "17%",
+    "rating": 4.0,
+    "description": "Promotes healthy digestion and reduces bloating.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Joint Flex Max",
+    "image": "https://ofoghdarou.com/wp-content/uploads/2024/12/Artboard-89-1024x1024.png",
+    "price": 2550,
+    "discount": "20%",
+    "rating": 4.8,
+    "description": "Maintains joint flexibility and reduces discomfort.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Immune Guard Tablets",
+    "image": "https://m.media-amazon.com/images/I/51h12xvWj3L._UF1000,1000_QL80_.jpg",
+    "price": 2150,
+    "discount": "19%",
+    "rating": 4.5,
+    "description": "Strengthens immunity naturally.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Daily Essentials Multivitamin",
+    "image": "https://media.amway.in/sys-master/images/h2e/hdd/9201504550942/EIA.w800.h800.313504ID_Daily-1201.png",
+    "price": 2000,
+    "discount": "18%",
+    "rating": 4.2,
+    "description": "Provides essential daily vitamins and minerals.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Bone & Vitamin D Complex",
+    "image": "https://www.nutrifactor.com.pk/cdn/shop/files/Bonex-D-30-New.png?v=1717676296",
+    "price": 2350,
+    "discount": "18%",
+    "rating": 4.7,
+    "description": "Supports bone health and strengthens teeth.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Herbal Sleep Support",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj2sACMYCFEHBS6HmHPIh3rnMNDfFoD4C3Lw&s",
+    "price": 1720,
+    "discount": "19%",
+    "rating": 4.1,
+    "description": "Helps improve sleep quality and reduce stress.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Probiotic Digestive Support",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTHT1gNU5CACA8uBwVX4WoqO1okY2Q1lLAuw&s",
+    "price": 2050,
+    "discount": "20%",
+    "rating": 4.4,
+    "description": "Maintains a healthy digestive system.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Energy Vitality Booster",
+    "image": "https://m.media-amazon.com/images/I/61+Dkz3cgKL.jpg",
+    "price": 2250,
+    "discount": "0%",
+    "rating": 4.5,
+    "description": "Increases energy levels and reduces fatigue.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Cardio Heart Support",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBg_Mo1wc2hHxpXwcFO5MTLugUh-e7eM97Xg&s",
+    "price": 2450,
+    "discount": "20%",
+    "rating": 4.8,
+    "description": "Supports cardiovascular health and circulation.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Herbal Detox Capsules",
+    "image": "https://www.gaiaherbs.com/cdn/shop/files/Gaia-Herbs-Gas-And-Bloating_LAC10050_104_PDP_4c8fb95d-af69-4ff5-b9ad-9f0417d0bb0e.png?v=1695396511",
+    "price": 1580,
+    "discount": "16%",
+    "rating": 4.0,
+    "description": "Detoxifies the body naturally and improves digestion.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Advanced Omega 3 Plus",
+    "image": "https://shop.biotechusa.com/cdn/shop/products/600x600_MegaOmega3_180caps.png?v=1623329820",
+    "price": 2300,
+    "discount": "22%",
+    "rating": 4.7,
+    "description": "Enhances brain function and cardiovascular health.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Vitamin B Complex Boost",
+    "image": "https://aor.ca/wp-content/uploads/2023/01/AOR04167-Advanced-B-Complex.png",
+    "price": 1880,
+    "discount": "18%",
+    "rating": 4.3,
+    "description": "Supports energy metabolism and nervous system health.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Herbal Bloating Relief",
+    "image": "https://www.gaiaherbs.com/cdn/shop/files/Gaia-Herbs-Gas-And-Bloating_LAC10050_104_PDP_4c8fb95d-af69-4ff5-b9ad-9f0417d0bb0e.png?v=1695396511",
+    "price": 1520,
+    "discount": "17%",
+    "rating": 3.9,
+    "description": "Reduces bloating and supports gut health.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Joint Flex Advanced",
+    "image": "https://ofoghdarou.com/wp-content/uploads/2024/12/Artboard-89-1024x1024.png",
+    "price": 2580,
+    "discount": "20%",
+    "rating": 4.7,
+    "description": "Helps maintain joint mobility and reduce discomfort.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Immunity Shield Tablets",
+    "image": "https://m.media-amazon.com/images/I/51h12xvWj3L._UF1000,1000_QL80_.jpg",
+    "price": 2180,
+    "discount": "19%",
+    "rating": 4.5,
+    "description": "Strengthens immune response naturally.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Daily Wellness Multivitamin",
+    "image": "https://media.amway.in/sys-master/images/h2e/hdd/9201504550942/EIA.w800.h800.313504ID_Daily-1201.png",
+    "price": 2020,
+    "discount": "18%",
+    "rating": 4.2,
+    "description": "Provides essential nutrients for daily health.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Bone Strength D3 Plus",
+    "image": "https://www.nutrifactor.com.pk/cdn/shop/files/Bonex-D-30-New.png?v=1717676296",
+    "price": 2380,
+    "discount": "18%",
+    "rating": 4.6,
+    "description": "Supports bone density and strengthens teeth.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Herbal Sleep Support Plus",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj2sACMYCFEHBS6HmHPIh3rnMNDfFoD4C3Lw&s",
+    "price": 1740,
+    "discount": "19%",
+    "rating": 4.1,
+    "description": "Enhances sleep quality and reduces stress levels.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Immunity Plus Capsules",
+    "image": "https://png.pngtree.com/png-clipart/20250115/original/pngtree-green-and-white-herbal-capsules-for-health-supplements-png-image_20196700.png",
+    "price": 2120,
+    "discount": "20%",
+    "rating": 4.5,
+    "description": "Enhances immunity and overall wellness naturally.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Vitamin B Energy Boost",
+    "image": "https://aor.ca/wp-content/uploads/2023/01/AOR04167-Advanced-B-Complex.png",
+    "price": 1870,
+    "discount": "18%",
+    "rating": 4.3,
+    "description": "Supports metabolism and energy production.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Omega Heart Formula",
+    "image": "https://shop.biotechusa.com/cdn/shop/products/600x600_MegaOmega3_180caps.png?v=1623329820",
+    "price": 2270,
+    "discount": "22%",
+    "rating": 4.8,
+    "description": "Supports cardiovascular and cognitive health.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Herbal Digestive Relief",
+    "image": "https://www.gaiaherbs.com/cdn/shop/files/Gaia-Herbs-Gas-And-Bloating_LAC10050_104_PDP_4c8fb95d-af69-4ff5-b9ad-9f0417d0bb0e.png?v=1695396511",
+    "price": 1560,
+    "discount": "17%",
+    "rating": 4.1,
+    "description": "Reduces bloating and supports healthy digestion.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Joint Care Advanced",
+    "image": "https://ofoghdarou.com/wp-content/uploads/2024/12/Artboard-89-1024x1024.png",
+    "price": 2600,
+    "discount": "20%",
+    "rating": 4.7,
+    "description": "Maintains joint flexibility and reduces discomfort.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Immune Boost Plus",
+    "image": "https://m.media-amazon.com/images/I/51h12xvWj3L._UF1000,1000_QL80_.jpg",
+    "price": 2180,
+    "discount": "19%",
+    "rating": 4.6,
+    "description": "Strengthens the immune system naturally.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Daily Health Multivitamin",
+    "image": "https://media.amway.in/sys-master/images/h2e/hdd/9201504550942/EIA.w800.h800.313504ID_Daily-1201.png",
+    "price": 2030,
+    "discount": "18%",
+    "rating": 4.2,
+    "description": "Provides essential nutrients for daily wellness.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Bone Strength Plus D3",
+    "image": "https://www.nutrifactor.com.pk/cdn/shop/files/Bonex-D-30-New.png?v=1717676296",
+    "price": 2370,
+    "discount": "18%",
+    "rating": 4.6,
+    "description": "Supports healthy bones and teeth.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Sleep Well Herbal",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj2sACMYCFEHBS6HmHPIh3rnMNDfFoD4C3Lw&s",
+    "price": 1730,
+    "discount": "19%",
+    "rating": 4.0,
+    "description": "Helps improve sleep and reduce stress.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Digestive Probiotic Formula",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTHT1gNU5CACA8uBwVX4WoqO1okY2Q1lLAuw&s",
+    "price": 2070,
+    "discount": "20%",
+    "rating": 4.4,
+    "description": "Maintains a healthy digestive system.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Energy Vital Max",
+    "image": "https://m.media-amazon.com/images/I/61+Dkz3cgKL.jpg",
+    "price": 2270,
+    "discount": "0%",
+    "rating": 4.5,
+    "description": "Boosts energy levels and reduces fatigue.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Heart Health Plus",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBg_Mo1wc2hHxpXwcFO5MTLugUh-e7eM97Xg&s",
+    "price": 2470,
+    "discount": "20%",
+    "rating": 4.8,
+    "description": "Supports cardiovascular health and circulation.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Herbal Detox Plus",
+    "image": "https://www.gaiaherbs.com/cdn/shop/files/Gaia-Herbs-Gas-And-Bloating_LAC10050_104_PDP_4c8fb95d-af69-4ff5-b9ad-9f0417d0bb0e.png?v=1695396511",
+    "price": 1590,
+    "discount": "16%",
+    "rating": 4.1,
+    "description": "Detoxifies the body and improves digestion.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Omega 3 Brain Boost",
+    "image": "https://shop.biotechusa.com/cdn/shop/products/600x600_MegaOmega3_180caps.png?v=1623329820",
+    "price": 2320,
+    "discount": "22%",
+    "rating": 4.7,
+    "description": "Supports brain function and heart health.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Vitamin B Complex Max",
+    "image": "https://aor.ca/wp-content/uploads/2023/01/AOR04167-Advanced-B-Complex.png",
+    "price": 1890,
+    "discount": "18%",
+    "rating": 4.3,
+    "description": "Supports nervous system and energy metabolism.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Bloating Herbal Relief",
+    "image": "https://www.gaiaherbs.com/cdn/shop/files/Gaia-Herbs-Gas-And-Bloating_LAC10050_104_PDP_4c8fb95d-af69-4ff5-b9ad-9f0417d0bb0e.png?v=1695396511",
+    "price": 1530,
+    "discount": "17%",
+    "rating": 3.9,
+    "description": "Reduces bloating and improves digestion naturally.",
+    "category": "Herbal"
+  },
+  {
+    "title": "Joint Flex Pro",
+    "image": "https://ofoghdarou.com/wp-content/uploads/2024/12/Artboard-89-1024x1024.png",
+    "price": 2620,
+    "discount": "20%",
+    "rating": 4.7,
+    "description": "Supports joint mobility and reduces discomfort.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Immune Guard Plus",
+    "image": "https://m.media-amazon.com/images/I/51h12xvWj3L._UF1000,1000_QL80_.jpg",
+    "price": 2200,
+    "discount": "19%",
+    "rating": 4.5,
+    "description": "Strengthens immunity naturally.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Daily Vital Multivitamin",
+    "image": "https://media.amway.in/sys-master/images/h2e/hdd/9201504550942/EIA.w800.h800.313504ID_Daily-1201.png",
+    "price": 2040,
+    "discount": "18%",
+    "rating": 4.2,
+    "description": "Provides essential nutrients for daily health.",
+    "category": "Vitamin & Supplements"
+  },
+  {
+    "title": "Bone Strength Advanced D3",
+    "image": "https://www.nutrifactor.com.pk/cdn/shop/files/Bonex-D-30-New.png?v=1717676296",
+    "price": 2400,
+    "discount": "18%",
+    "rating": 4.7,
+    "description": "Supports bone density and strengthens teeth.",
+    "category": "Vitamin & Supplements"
+  },  {
+    "title": "Aayurvedic Immunity Capsules",
+    "image": "https://png.pngtree.com/png-clipart/20250115/original/pngtree-green-and-white-herbal-capsules-for-health-supplements-png-image_20196700.png",
+    "price": 1980,
+    "discount": "15%",
+    "rating": 4.4,
+    "description": "Boosts immunity naturally using Aayurvedic herbs.",
+    "category": "Aayurveda"
+  },
+  {
+    "title": "Anti-Biotic Rapid Relief",
+    "image": "https://aor.ca/wp-content/uploads/2023/01/AOR04167-Advanced-B-Complex.png",
+    "price": 1650,
+    "discount": "10%",
+    "rating": 4.3,
+    "description": "Provides fast relief from bacterial infections.",
+    "category": "Anti-Biotic"
+  },
+  {
+    "title": "Anti-Cancer Herbal Support",
+    "image": "https://shop.biotechusa.com/cdn/shop/products/600x600_MegaOmega3_180caps.png?v=1623329820",
+    "price": 3200,
+    "discount": "20%",
+    "rating": 4.6,
+    "description": "Supports overall wellness during cancer treatment.",
+    "category": "Anti-Cancer"
+  },
+  {
+    "title": "Anti-Coagulant Heart Support",
+    "image": "https://www.gaiaherbs.com/cdn/shop/files/Gaia-Herbs-Gas-And-Bloating_LAC10050_104_PDP_4c8fb95d-af69-4ff5-b9ad-9f0417d0bb0e.png?v=1695396511",
+    "price": 2750,
+    "discount": "18%",
+    "rating": 4.5,
+    "description": "Helps maintain healthy blood flow.",
+    "category": "Anti-Coagulants"
+  },
+  {
+    "title": "Cold Relief Syrup",
+    "image": "https://ofoghdarou.com/wp-content/uploads/2024/12/Artboard-89-1024x1024.png",
+    "price": 1550,
+    "discount": "12%",
+    "rating": 4.2,
+    "description": "Reduces symptoms of cold and nasal congestion.",
+    "category": "Anti-Cold"
+  },
+  {
+    "title": "Anti-Fungal Skin Cream",
+    "image": "https://m.media-amazon.com/images/I/51h12xvWj3L._UF1000,1000_QL80_.jpg",
+    "price": 1450,
+    "discount": "15%",
+    "rating": 4.1,
+    "description": "Effective relief from fungal infections.",
+    "category": "Anti-Fungal"
+  },
+  {
+    "title": "Allergy Relief Capsules",
+    "image": "https://media.amway.in/sys-master/images/h2e/hdd/9201504550942/EIA.w800.h800.313504ID_Daily-1201.png",
+    "price": 1850,
+    "discount": "17%",
+    "rating": 4.3,
+    "description": "Reduces symptoms of seasonal allergies.",
+    "category": "Anti-Histamin / Allergy"
+  },
+  {
+    "title": "Blood Pressure Support",
+    "image": "https://www.nutrifactor.com.pk/cdn/shop/files/Bonex-D-30-New.png?v=1717676296",
+    "price": 2500,
+    "discount": "18%",
+    "rating": 4.5,
+    "description": "Helps maintain healthy blood pressure levels.",
+    "category": "Anti-Hypertensive"
+  },
+  {
+    "title": "Pain Relief Anti-Inflammatory",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj2sACMYCFEHBS6HmHPIh3rnMNDfFoD4C3Lw&s",
+    "price": 1650,
+    "discount": "16%",
+    "rating": 4.2,
+    "description": "Reduces inflammation and relieves pain.",
+    "category": "Anti-Inflammatory"
+  },
+  {
+    "title": "Thyroid Support Tablets",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTHT1gNU5CACA8uBwVX4WoqO1okY2Q1lLAuw&s",
+    "price": 2100,
+    "discount": "18%",
+    "rating": 4.4,
+    "description": "Helps maintain healthy thyroid function.",
+    "category": "Anti-Thyroid"
+  },
+  {
+    "title": "Antiseptic Skin Spray",
+    "image": "https://m.media-amazon.com/images/I/61+Dkz3cgKL.jpg",
+    "price": 1200,
+    "discount": "15%",
+    "rating": 4.1,
+    "description": "Cleans and disinfects minor cuts and wounds.",
+    "category": "Antiseptic & Disinfectant"
+  },
+  {
+    "title": "Asthma Relief Inhaler",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBg_Mo1wc2hHxpXwcFO5MTLugUh-e7eM97Xg&s",
+    "price": 2800,
+    "discount": "20%",
+    "rating": 4.6,
+    "description": "Supports easier breathing during asthma attacks.",
+    "category": "Asthma"
+  },
+  {
+    "title": "Baby Growth Formula",
+    "image": "https://png.pngtree.com/png-clipart/20250115/original/pngtree-green-and-white-herbal-capsules-for-health-supplements-png-image_20196700.png",
+    "price": 2300,
+    "discount": "10%",
+    "rating": 4.2,
+    "description": "Supports healthy growth in infants.",
+    "category": "Baby Food"
+  },
+  {
+    "title": "Baby Care Lotion",
+    "image": "https://aor.ca/wp-content/uploads/2023/01/AOR04167-Advanced-B-Complex.png",
+    "price": 1450,
+    "discount": "12%",
+    "rating": 4.3,
+    "description": "Gentle care for baby’s skin.",
+    "category": "Baby Products"
+  },
+  {
+    "title": "Skin Glow Cream",
+    "image": "https://shop.biotechusa.com/cdn/shop/products/600x600_MegaOmega3_180caps.png?v=1623329820",
+    "price": 2000,
+    "discount": "18%",
+    "rating": 4.5,
+    "description": "Enhances skin radiance and texture.",
+    "category": "Beauty & Cosmetic"
+  },
+  {
+    "title": "Cardiac Support Capsules",
+    "image": "https://www.gaiaherbs.com/cdn/shop/files/Gaia-Herbs-Gas-And-Bloating_LAC10050_104_PDP_4c8fb95d-af69-4ff5-b9ad-9f0417d0bb0e.png?v=1695396511",
+    "price": 2750,
+    "discount": "20%",
+    "rating": 4.6,
+    "description": "Supports healthy heart function.",
+    "category": "Cardiac"
+  },
+  {
+    "title": "Pain Relief Cream",
+    "image": "https://ofoghdarou.com/wp-content/uploads/2024/12/Artboard-89-1024x1024.png",
+    "price": 1650,
+    "discount": "15%",
+    "rating": 4.2,
+    "description": "Soothes aches and reduces inflammation.",
+    "category": "Cream and Ointment"
+  },
+  {
+    "title": "Diabetes Support Tablets",
+    "image": "https://m.media-amazon.com/images/I/51h12xvWj3L._UF1000,1000_QL80_.jpg",
+    "price": 2400,
+    "discount": "18%",
+    "rating": 4.5,
+    "description": "Helps maintain healthy blood sugar levels.",
+    "category": "Diabetes"
+  },
+  {
+    "title": "Digital Stethoscope Pro",
+    "image": "https://media.amway.in/sys-master/images/h2e/hdd/9201504550942/EIA.w800.h800.313504ID_Daily-1201.png",
+    "price": 4500,
+    "discount": "5%",
+    "rating": 4.7,
+    "description": "Professional digital stethoscope for accurate diagnostics.",
+    "category": "Digital Stethoscope"
+  },
+  {
+    "title": "Diuretic Support Capsules",
+    "image": "https://www.nutrifactor.com.pk/cdn/shop/files/Bonex-D-30-New.png?v=1717676296",
+    "price": 1800,
+    "discount": "12%",
+    "rating": 4.3,
+    "description": "Helps regulate fluid balance and reduce swelling.",
+    "category": "Diuretics"
+  }
+],
+"specialoffer":[
+  {
+    "discount": "25%",
+    "image": "https://png.pngtree.com/png-clipart/20240619/original/pngtree-drug-capsule-pill-from-prescription-in-drugstore-pharmacy-for-treatment-health-png-image_15366552.png",
+    "name": "Vitamin C Capsule",
+    "description": "Boost your immunity with essential Vitamin C capsules.",
+    "discountPrice": "NPR 120",
+    "realPrice": "NPR 160"
+  },
+  {
+    "discount": "10%",
+    "image": "https://png.pngtree.com/png-clipart/20240619/original/pngtree-drug-capsule-pill-from-prescription-in-drugstore-pharmacy-for-treatment-health-png-image_15366552.png",
+    "name": "Omega 3 Fish Oil",
+    "description": "Supports heart and brain health with high-quality Omega 3.",
+    "discountPrice": "NPR 180",
+    "realPrice": "NPR 200"
+  },
+  {
+    "discount": "15%",
+    "image": "https://png.pngtree.com/png-clipart/20240619/original/pngtree-drug-capsule-pill-from-prescription-in-drugstore-pharmacy-for-treatment-health-png-image_15366552.png",
+    "name": "Multivitamin Tablets",
+    "description": "Complete daily nutrients for overall wellness.",
+    "discountPrice": "NPR 150",
+    "realPrice": "NPR 180"
+  },
+  {
+    "discount": "30%",
+    "image": "https://png.pngtree.com/png-clipart/20240619/original/pngtree-drug-capsule-pill-from-prescription-in-drugstore-pharmacy-for-treatment-health-png-image_15366552.png",
+    "name": "Calcium + Vitamin D",
+    "description": "Strengthens bones and supports healthy joints.",
+    "discountPrice": "NPR 140",
+    "realPrice": "NPR 200"
+  },
+  {
+    "discount": "20%",
+    "image": "https://png.pngtree.com/png-clipart/20240619/original/pngtree-drug-capsule-pill-from-prescription-in-drugstore-pharmacy-for-treatment-health-png-image_15366552.png",
+    "name": "Vitamin B Complex",
+    "description": "Boosts energy and supports nervous system health.",
+    "discountPrice": "NPR 160",
+    "realPrice": "NPR 200"
+  },
+  {
+    "discount": "18%",
+    "image": "https://png.pngtree.com/png-clipart/20240619/original/pngtree-drug-capsule-pill-from-prescription-in-drugstore-pharmacy-for-treatment-health-png-image_15366552.png",
+    "name": "Zinc + Vitamin C",
+    "description": "Supports immunity and overall health.",
+    "discountPrice": "NPR 130",
+    "realPrice": "NPR 160"
+  }
+]
+
+
+}

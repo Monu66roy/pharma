@@ -1,0 +1,219 @@
+import React, { useState } from 'react'
+import 'remixicon/fonts/remixicon.css'
+
+const Navbar = () => {
+  const [isMobileOpen, setIsMobileOpen] = useState(false)
+  const [openDropdown, setOpenDropdown] = useState(null)
+
+  const toggleMobile = () => setIsMobileOpen((prev) => !prev)
+  const closeMobile = () => setIsMobileOpen(false)
+
+  const menuItems = [
+    { label: 'Home', href: '#' },
+    {
+      label: 'Shop',
+      href: '#',
+      children: [
+        { label: 'All Products', href: '#' },
+        { label: 'Categories', href: '#' },
+        { label: 'Best Sellers', href: '#' },
+      ],
+    },
+    { label: 'About', href: '#' },
+    { label: 'Contact', href: '#' },
+    { label: 'Blog', href: '#' },
+    {
+      label: 'Pages',
+      href: '#',
+      children: [
+        { label: 'FAQ', href: '#' },
+        { label: 'Shipping & Returns', href: '#' },
+        { label: 'Terms & Privacy', href: '#' },
+      ],
+    },
+  ]
+
+  return (
+    <>
+      {/* Topbar */}
+      <div className="bg-gradient-to-r from-blue-600 to-indigo-600 w-full h-9 flex items-center justify-between px-4 sm:px-6">
+        <div className="left-10 relative hidden md:flex items-center gap-4 text-white text-xs">
+          <span className="flex items-center gap-1"><i className="ri-phone-line"></i> +9779827892011</span>
+          <span className="hidden lg:flex items-center gap-1"><i className="ri-time-line"></i> Mon - Sat : 9am - 8pm</span>
+        </div>
+        <p className="text-white text-[10px]  font-medium truncate mx-auto md:mx-0">
+          Earn rewards with every purchase. Free delivery above NPR 5000.
+        </p>
+        <div className="flex relative right-10 items-center gap-4 text-white text-xs">
+          <button className="flex items-center gap-1 hover:text-yellow-300 transition" aria-label="Get the app">
+            <i className="ri-smartphone-line"></i> <span className="hidden sm:inline">Get App</span>
+          </button>
+          <button className="flex items-center gap-1 hover:text-yellow-300 transition" aria-label="Find a store">
+            <i className="ri-map-pin-line"></i> <span className="hidden sm:inline">Store</span>
+          </button>
+        </div>
+      </div>
+
+      {/* Main Navbar */}
+      <div className="bg-white w-full sticky top-0 z-50 shadow-sm border-b border-gray-100">
+        <nav className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 items-center h-20 px-4 sm:px-6 relative">
+          {/* Logo */}
+          <button
+            className="justify-self-start relative left-10 text-3xl font-extrabold tracking-tight text-gray-900 hover:text-blue-600 transition"
+            aria-label="Go to homepage"
+            onClick={closeMobile}
+          >
+            Phar<span className="text-blue-600">ma</span>
+          </button>
+
+          {/* Search (desktop) */}
+          <div className="w-150 px-20 py-20  hidden md:flex items-center justify-center">
+            <label htmlFor="site-search" className="sr-only">Search</label>
+            <div className="w-full max-w-lg relative">
+              <i className="ri-search-line absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"></i>
+              <input
+                id="site-search"
+                type="text"
+                placeholder="Search medicines, health products..."
+                className="w-full pl-10 pr-14 py-2.5 rounded-full bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 placeholder:text-gray-400"
+              />
+              <button
+                className="absolute right-1 top-1/2 -translate-y-1/2 px-3.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-medium transition"
+                aria-label="Submit search"
+              >
+                Search
+              </button>
+            </div>
+          </div>
+
+          {/* Icons */}
+          <ul className="justify-self-end flex items-center gap-2 sm:gap-3 text-gray-700">
+            <li>
+              <button className="relative p-2 rounded-full hover:bg-gray-100 hover:text-blue-600 transition" aria-label="Favorites">
+                <i className="ri-heart-line text-[22px]"></i>
+                <span className="absolute -top-0.5 -right-0.5 min-w-[16px] h-[16px] text-[10px] bg-red-500 text-white rounded-full px-1 leading-4 text-center">2</span>
+              </button>
+            </li>
+            <li>
+              <button className="relative p-2 rounded-full hover:bg-gray-100 hover:text-blue-600 transition" aria-label="Cart">
+                <i className="ri-shopping-cart-line text-[22px]"></i>
+                <span className="absolute -top-0.5 -right-0.5 min-w-[16px] h-[16px] text-[10px] bg-blue-600 text-white rounded-full px-1 leading-4 text-center">3</span>
+              </button>
+            </li>
+            <li>
+              <button className="px-2 py-1.5 rounded-full hover:bg-gray-100 hover:text-blue-600 transition flex items-center gap-2" aria-label="Account">
+                <i className="ri-user-line text-[22px]"></i>
+                <span className="hidden sm:inline text-sm font-semibold">Sign in</span>
+              </button>
+            </li>
+            {/* Hamburger */}
+            <li className="md:hidden">
+              <button
+                onClick={toggleMobile}
+                aria-label="Toggle menu"
+                aria-expanded={isMobileOpen}
+                className="p-2 hover:text-blue-600 transition"
+              >
+                <i className={isMobileOpen ? 'ri-close-line text-2xl' : 'ri-menu-line text-2xl'}></i>
+              </button>
+            </li>
+          </ul>
+        </nav>
+
+        {/* Desktop menu */}
+        <div className="hidden md:block bg-white">
+          <ul className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center gap-2 lg:gap-4 h-12 text-gray-800 font-medium">
+            {menuItems.map((item) => (
+              <li key={item.label} className="relative">
+                {!item.children ? (
+                  <a href={item.href} className="inline-block px-3 py-2 rounded-md hover:bg-gray-50 hover:text-blue-700 transition">
+                    {item.label}
+                  </a>
+                ) : (
+                  <div
+                    className="group inline-flex items-center gap-1 cursor-pointer select-none px-3 py-2 rounded-md hover:bg-gray-50"
+                    onMouseEnter={() => setOpenDropdown(item.label)}
+                    onMouseLeave={() => setOpenDropdown(null)}
+                  >
+                    <span className="hover:text-blue-700 transition">{item.label}</span>
+                    <i className="ri-arrow-down-s-line text-xl text-gray-500 group-hover:text-blue-700"></i>
+                    <div
+                      className={`${openDropdown === item.label ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-2'} absolute left-0 mt-3 w-60 bg-white rounded-lg shadow-lg ring-1 ring-black/5 transition-all duration-200`}
+                    >
+                      <ul className="py-2">
+                        {item.children.map((child) => (
+                          <li key={child.label}>
+                            <a
+                              href={child.href}
+                              className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-blue-700"
+                            >
+                              {child.label}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Mobile menu */}
+        {isMobileOpen && (
+          <div className="md:hidden border-t border-gray-100 bg-white">
+            <div className="px-4 py-4">
+              <div className="relative mb-3">
+                <i className="ri-search-line absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                <input
+                  type="text"
+                  placeholder="Search..."
+                  className="w-full pl-10 pr-3 py-2.5 rounded-md bg-gray-50 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                />
+              </div>
+              <ul className="space-y-1">
+                {menuItems.map((item) => (
+                  <li key={item.label} className="">
+                    {!item.children ? (
+                      <a
+                        href={item.href}
+                        onClick={closeMobile}
+                        className="flex items-center justify-between px-2 py-2 rounded-md hover:bg-gray-50"
+                      >
+                        <span>{item.label}</span>
+                        <i className="ri-arrow-right-s-line"></i>
+                      </a>
+                    ) : (
+                      <details className="group">
+                        <summary className="flex items-center justify-between px-2 py-2 rounded-md cursor-pointer hover:bg-gray-50">
+                          <span>{item.label}</span>
+                          <i className="ri-arrow-down-s-line transition group-open:rotate-180"></i>
+                        </summary>
+                        <ul className="pl-4 py-1">
+                          {item.children.map((child) => (
+                            <li key={child.label}>
+                              <a
+                                href={child.href}
+                                onClick={closeMobile}
+                                className="block px-2 py-2 rounded-md hover:bg-gray-50 text-sm"
+                              >
+                                {child.label}
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      </details>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        )}
+      </div>
+    </>
+  )
+}
+
+export default Navbar

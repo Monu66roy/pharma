@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+body,html{
+  height: 100%;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+.search-bar{
+  padding: 5px;
+}
+.search-bar input{
+  padding: 10px;
+}
+.footer-container{
+  padding: 20px 40px;
+}
+.send-message{
+  margin-top:10px;
+}
+.send-message input{
+  padding: 10px 15px;
+}
+
+.fav-continer{
+  padding: 10px;
+}
+.fav-card{
+  padding: 10px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+.product-name{
+  margin-bottom: 0px;
+}
+.fav-card-content{
+  margin-left: 10px;
+}
+.W-head-h1{
+  margin: 10px;
+}
+.hero-Section{
+  padding: 0px 40px;
+}
